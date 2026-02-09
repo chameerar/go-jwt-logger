@@ -83,7 +83,7 @@ func decodeJWT(token string) (map[string]interface{}, error) {
 func main() {
 	port := ":8080"
 
-	http.HandleFunc("/", handleRequest)
+	http.HandleFunc("/log", handleRequest)
 
 	log.Printf("JWT Logger server starting on port %s\n", port)
 	log.Printf("Send GET requests with Authorization: Bearer <jwt-token>\n")
